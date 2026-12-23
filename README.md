@@ -9,15 +9,15 @@ Team performance (less weighted)
 
 Awards and achievements 
 
-Exported as a .csv file for further analysis and model training in Python.
+Exported as `Best in EPL.csv` for further analysis and model training in Python.
 
 Machine Learning
-An XGBoost regression model was trained to predict total points based on player stats. The model learned its own scoring system and was compared against the manually created point system.
+An XGBoost regression model was trained to predict total points based on player stats. The model learned its own scoring system and was compared against the manually created point system. In 5-fold cross-validation it reaches R² 0.67 (average error about 17 points); with 45 players, treat it as a demonstration.
 
 Model Interpretability
 SHAP values were used to interpret model predictions and understand the contribution of each feature.
 Compared with feature importance (F-score) to evaluate which method better explained player value.
-SHAP proved more insightful by emphasizing impactful variables like Ballon d'Or nominations and Goals per Game, rather than raw goal totals.
+SHAP proved more insightful by emphasizing impactful variables like Top 10 Ballon d'Or placements and Goals per Game, rather than raw goal totals.
 
 A heatmap was created to explore factors most associated with being nominated for the ballon d'or which were goals, assists, and winning the Premier League.
 
